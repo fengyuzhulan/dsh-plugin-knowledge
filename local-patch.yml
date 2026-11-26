@@ -1,0 +1,4 @@
+# 临时 cordis.yml — 本地开发 patch
+- insert:
+    - id: knowledge-base
+      name: e:/AI/日常实验/dsh-plugin-knowledge/dist/index.js
